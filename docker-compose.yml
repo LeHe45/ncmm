@@ -10,7 +10,7 @@ services:
     ports:
       - 3899:3899
     volumes:
-      - ./data:/data
+      - ncmm-data:/data
     extra_hosts:
       - "host.docker.internal:host-gateway"
     environment:
@@ -40,3 +40,6 @@ services:
 #   docker compose run --rm ncmm playids --ids 12345
 #   docker compose run --rm ncmm --help
 # ============================================================
+
+volumes:
+  ncmm-data:
